@@ -5,7 +5,7 @@
 #include "InventoryManager.h"  // Fixed: match actual filename casing
 
 int main(int argc, char *argv[])
-{
+{// let say this is new change in code
     QGuiApplication app(argc, argv);
 
     QQuickStyle::setStyle("Basic");
